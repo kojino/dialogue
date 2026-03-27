@@ -1,0 +1,12 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+knowledge/profiles/
+knowledge/chroma_db/
+*.egg-info/
+dist/
+build/
+.claude/
+Taniguchi/
+Hirai/

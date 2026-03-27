@@ -1,0 +1,17 @@
+[project]
+name = "dialogue"
+version = "0.1.0"
+description = "Multi-agent dialogue system: Taniguchi x Hirai researcher bots"
+requires-python = ">=3.10"
+dependencies = [
+    "anthropic>=0.40",
+    "chromadb>=0.5",
+    "pymupdf>=1.24",
+    "python-dotenv>=1.0",
+]
+
+[project.optional-dependencies]
+slack = ["slack-bolt>=1.18"]
+
+[project.scripts]
+dialogue = "src.main:main"
